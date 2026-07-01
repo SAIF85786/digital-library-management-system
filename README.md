@@ -179,9 +179,9 @@ This project is licensed under the MIT License.
 
 ## 👨‍💻 Author
 
-**Saif Shaikh**
+**Saif Sayyed**
 
-GitHub: https://github.com/YOUR_USERNAME
+GitHub: https://github.com/SAIF85786
 
 ---
 
